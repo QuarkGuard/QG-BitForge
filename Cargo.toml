@@ -1,0 +1,20 @@
+[package]
+name = "qg-bitforge"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.85"
+description = "A small OS-random-backed bit string generator"
+license = "MIT"
+repository = "https://github.com/QuarkGuard/QG-BitForge"
+readme = "README.md"
+
+[dependencies]
+base64 = "0.22"
+getrandom = "0.3"
+zeroize = "1.8"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
